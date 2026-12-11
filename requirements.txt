@@ -1,0 +1,8 @@
+# Suggested packages; follow notebook-specific setup instructions.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tensorflow
+joblib
